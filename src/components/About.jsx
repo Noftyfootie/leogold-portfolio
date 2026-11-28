@@ -89,12 +89,5 @@ function About() {
 }
 
 export default About;
-function today() {
-  const day = 23;
-  const month = "November";
-}
 
 // https://leogolg-portfolio.netlify.app/
-console.log("Update");
-console.log(today);
-console.log(today);
