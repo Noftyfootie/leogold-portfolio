@@ -92,4 +92,4 @@ export default About;
 
 // https://leogolg-portfolio.netlify.app/
 console.log("today");
-console.log();
+console.log("");
